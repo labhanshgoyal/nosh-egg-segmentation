@@ -1,0 +1,6 @@
+data/
+results/sam/
+__pycache__/
+*.mp4
+
+.venv/

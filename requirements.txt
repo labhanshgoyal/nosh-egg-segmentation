@@ -1,0 +1,12 @@
+opencv-python
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+# Task 1 only
+torch
+transformers
+pillow
+# video download
+yt-dlp
