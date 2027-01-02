@@ -1,8 +1,8 @@
 blur: 5
 clahe_clip: 2.0
 # HSV ranges for white and brown eggs; tune on the dev split
-white: {lo: [0, 0, 140], hi: [180, 70, 255]}
-brown: {lo: [5, 60, 80], hi: [25, 180, 255]}
+white: {lo: [0, 0, 155], hi: [180, 45, 255]}
+brown: {lo: [0, 255, 255], hi: [0, 255, 255]}
 open_k: 5
 close_k: 11
 min_area_frac: 0.005
